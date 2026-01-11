@@ -1,0 +1,217 @@
+🧱 ONE-PAGE LANDING SITE STRUCTURE (FINAL)
+🔹 SECTION 1: HERO (FIRST SCREEN)
+
+Purpose: Instant clarity. No confusion. No fluff.
+
+Headline (big & bold):
+Professional Business Websites – R1,000 | Delivered in 72 Hours
+
+Sub-headline:
+Simple, clean websites for small businesses that need to get online fast — without delays or agency prices.
+
+Primary CTA button:
+👉 Get My Website Started
+
+Secondary CTA (smaller):
+See what’s included ↓
+
+⚠️ Price and time must be visible immediately.
+
+🔹 SECTION 2: WHO THIS IS FOR (CLIENT FILTER)
+
+Purpose: Stop wrong clients early.
+
+Title:
+Is this service right for you?
+
+Two short columns:
+
+✔ Ideal for:
+
+Small businesses & SMEs
+
+Entrepreneurs & startups
+
+Side hustles
+
+Businesses that just need an online presence
+
+✖ Not suitable for:
+
+Online stores
+
+Booking or payment systems
+
+Complex custom platforms
+
+Advanced functionality needs
+
+This section alone will save you hours of stress.
+
+🔹 SECTION 3: THE R1,000 PACKAGE (SCOPE LOCK)
+
+Purpose: Make pricing and limits crystal clear.
+
+Title:
+What you get for R1,000
+
+Bullet list:
+
+1–3 page static website
+
+Mobile-responsive design
+
+About, Services & Contact sections
+
+WhatsApp button or contact form
+
+Google Maps integration
+
+Basic SEO setup
+
+Unique layout (no duplicates)
+
+1 round of minor text changes
+
+Bold line underneath:
+✅ No hidden costs.
+✅ No long contracts.
+
+🔹 SECTION 4: WHAT’S NOT INCLUDED (BOUNDARY WALL)
+
+Purpose: Prevent “but I thought…” problems.
+
+Title:
+What’s not included
+
+Bullet list:
+
+Online stores or payments
+
+Booking systems
+
+Custom animations
+
+Logo or branding design
+
+Unlimited revisions
+
+Hosting & domain (available as add-ons)
+
+Important sentence (must be visible):
+This package is designed for a simple online presence. Advanced features are available as paid upgrades.
+
+🔹 SECTION 5: OPTIONAL ADD-ONS (UPSELL ZONE)
+
+Purpose: Show upgrade path without pressure.
+
+Title:
+Optional add-ons & upgrades
+
+Simple list with prices:
+
+Hosting & maintenance – from R199/month
+
+Extra pages – R300 per page
+
+Copywriting – from R500
+
+SEO upgrade – from R1,500
+
+Dynamic website upgrade – quoted separately
+
+Line below:
+You can start simple and upgrade anytime.
+
+🔹 SECTION 6: HOW IT WORKS (PROCESS FLOW)
+
+Purpose: Remove uncertainty and protect your 72-hour promise.
+
+Title:
+How it works
+
+Step-by-step (numbered):
+
+1. Contact Us
+Reach out via WhatsApp or the contact form.
+
+2. Payment & Onboarding
+Choose the package and confirm payment.
+We send you a short onboarding form.
+
+3. Content Submission
+You send:
+
+Business details
+
+Text/content
+
+Images (if any)
+
+⚠️ The 72-hour delivery starts only after all content is received.
+
+4. Website Build
+We design and build your website.
+
+5. Review
+1 round of small text changes included.
+
+6. Go Live
+Website delivered and ready to use.
+
+🔹 SECTION 7: DELIVERY TIMELINE (EXPECTATION CONTROL)
+
+Purpose: Protect yourself legally and mentally.
+
+Title:
+Delivery timeline
+
+Text:
+Once payment and all required content are received, your website will be completed within 72 hours.
+
+Delays in sending content may result in delivery delays.
+
+🔹 SECTION 8: FAQ (ABUSE PREVENTION)
+
+Purpose: Kill repetitive questions.
+
+Must-have FAQs:
+
+Is the price really R1,000?
+
+Will my website be unique?
+
+Can I upgrade later?
+
+Do you offer refunds?
+
+Do you use templates or AI? (Answer carefully)
+
+Can you host my site?
+
+Keep answers short and firm.
+
+🔹 SECTION 9: FINAL CTA (DECISION POINT)
+
+Purpose: Action or exit.
+
+Headline:
+Ready to get your business online?
+
+CTA Button:
+👉 Start My Website
+
+Small line under button:
+Limited slots available per week.
+
+🔑 GOLDEN RULES FOR THIS PAGE
+
+Price appears at least 3 times
+
+Boundaries appear before payment
+
+Process is step-by-step
+
+No “maybe” language
+
+No over-promising
